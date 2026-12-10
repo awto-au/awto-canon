@@ -6,7 +6,7 @@ camera card.
 
 ## Built artifact
 
-- Source tree: `/mnt/2tb/git/magiclantern_simplified`
+- Source: `awto-au/awto-magiclantern` branch `5d3-133-port` (commit `0baca37cc`); local clone `/mnt/2tb/git/magiclantern_simplified`
 - Platform: `platform/5D3.133`
 - Binary: `platform/5D3.133/build/autoexec.bin`
 - Size: 1,696 bytes
