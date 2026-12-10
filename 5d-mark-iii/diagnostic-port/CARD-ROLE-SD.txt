@@ -1,0 +1,14 @@
+CANON 5D MARK III 1.3.3 DIAGNOSTIC-PORT CARD
+
+AUTOEXEC.BIN is the restricted 1.3.3 heartbeat/USB-version diagnostic.
+DUMPER.BIN is the preserved portable ROM dumper and does not boot under that
+name.
+
+For the first diagnostic boot, insert only this SD card. Leave the recovery CF
+card out of the camera. Use a fully charged battery and be ready to remove it
+if the camera locks before USB becomes available.
+
+Expected result after Canon startup:
+- two 250 ms card-LED pulses if USB handler registration succeeds;
+- three 100 ms pulses if registration reports failure;
+- then one 100 ms heartbeat every three seconds.

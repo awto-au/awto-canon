@@ -1,0 +1,7 @@
+tmp/
+__pycache__/
+*.pyc
+# Canon firmware is proprietary; local copies live in /vendors/canon/
+*.FIR
+*.fir
+*.zip

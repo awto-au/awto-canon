@@ -1,0 +1,7 @@
+CANON 5D MARK III RECOVERY / ROM-DUMPER CARD
+
+This card intentionally boots the preserved portable ROM dumper.
+It is not the 1.3.3 Magic Lantern diagnostic port card.
+
+Keep this card out of the camera during diagnostic-port tests.
+Use it only when deliberately returning to the known ROM-dumper image.

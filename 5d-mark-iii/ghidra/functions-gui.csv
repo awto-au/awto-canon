@@ -1,0 +1,24 @@
+entry,size,name,first_instruction
+ff0de6c0,292,FUN_ff0de6c0,stmdb sp!;{r3;r4;r5;r6;r7;r8;r9;lr}
+ff0de8c0,144,FUN_ff0de8c0,stmdb sp!;{r4;r5;r6;r7;r8;r9;r10;lr}
+ff0dec24,128,FUN_ff0dec24,stmdb sp!;{r4;r5;r6;lr}
+ff0deca4,128,FUN_ff0deca4,stmdb sp!;{r4;r5;r6;lr}
+ff0ded68,56,FUN_ff0ded68,stmdb sp!;{r4;lr}
+ff0deda0,12,FUN_ff0deda0,ldr r1;[0xff0deb0c]
+ff0dedec,36,FUN_ff0dedec,stmdb sp!;{r4;lr}
+ff0def30,12,FUN_ff0def30,ldr r1;[0xff0deb0c]
+ff0def3c,108,FUN_ff0def3c,stmdb sp!;{r4;r5;r6;lr}
+ff0def9c,24,FUN_ff0def9c,ldr r1;[0xff0deb0c]
+ff0deffc,52,FUN_ff0deffc,stmdb sp!;{r4;lr}
+ff0df38c,100,FUN_ff0df38c,stmdb sp!;{r4;lr}
+ff0df3f0,100,FUN_ff0df3f0,stmdb sp!;{r4;r5;r6;lr}
+ff0df580,84,FUN_ff0df580,stmdb sp!;{r4;r5;r6;lr}
+ff0df5d4,84,FUN_ff0df5d4,stmdb sp!;{r4;r5;r6;lr}
+ff0df628,84,FUN_ff0df628,stmdb sp!;{r4;r5;r6;lr}
+ff0df67c,84,FUN_ff0df67c,stmdb sp!;{r4;r5;r6;lr}
+ff0df6d0,84,FUN_ff0df6d0,stmdb sp!;{r4;r5;r6;lr}
+ff0df824,88,FUN_ff0df824,stmdb sp!;{r4;lr}
+ff0dfb2c,240,FUN_ff0dfb2c,stmdb sp!;{r0;r1;r2;r3;r4;r5;r6;lr}
+ff0dfc20,64,FUN_ff0dfc20,stmdb sp!;{r4;lr}
+ff0dfdc8,132,FUN_ff0dfdc8,stmdb sp!;{r3;r4;r5;lr}
+ff0dfe4c,224,FUN_ff0dfe4c,stmdb sp!;{r3;r4;r5;lr}
