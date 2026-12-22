@@ -16,8 +16,9 @@ make -j4 \
   CONFIG_BOOT_SROM_DUMPER=y
 ```
 
-The isolated source checkout is `/mnt/2tb/git/magic-lantern-dumper-debug`.
-Its only source modification is in `src/reboot.c`.
+- Local checkout (not git): `/mnt/2tb/git/magic-lantern-dumper-debug`.
+- Only modified file: `src/reboot.c`; full patched copy in `src/reboot.c` here (GPL, Magic Lantern).
+- To rebuild: drop it over `src/reboot.c` of a `recovery` checkout at the revision above.
 
 ## Diagnostic checkpoints
 
